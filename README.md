@@ -1,46 +1,27 @@
 # ProjetosPython
 
-Repositório de estudos, exercícios e projetos desenvolvidos durante meu aprendizado de **Python**.
+Repositório de exercícios, estudos e pequenos projetos desenvolvidos em **Python**, reunindo atividades acadêmicas, conteúdos de cursos e experimentos práticos.
 
-Os arquivos foram produzidos principalmente a partir de cursos, atividades acadêmicas e desafios propostos por professores, com foco em prática e consolidação dos fundamentos da linguagem.
+## Organização
 
-## 🎯 Objetivos
-- Desenvolver domínio dos fundamentos de Python.
-- Praticar lógica de programação e resolução de problemas.
-- Aplicar funções, estruturas de dados e módulos.
-- Registrar a evolução dos estudos por meio de código executável.
-- Experimentar aplicações práticas da linguagem.
+- `fundacao-bradesco/` — exercícios introdutórios sobre variáveis, entrada e saída, condicionais, funções e manipulação de arquivos.
+- `puc-rs/` — atividades acadêmicas envolvendo lógica, cálculos, funções, datas, validações e resolução de problemas.
+- `augusto-galego/` — exemplos de integração e comunicação com aplicações por meio de **webhooks** e **WebSockets**.
 
-## 📚 Conteúdos
-- Variáveis e tipos de dados
-- Condicionais e loops
-- Funções
-- Listas, conjuntos e dicionários
-- Manipulação de arquivos
-- Programação assíncrona
-- APIs e webhooks
-- WebSockets
-- Projetos e exercícios acadêmicos
+## Conceitos praticados
 
-## 📁 Organização
-- `fundacao-bradesco/` — exercícios e exemplos desenvolvidos durante estudos de Python.
-- `puc-rs/` — atividades relacionadas à graduação.
-- `augusto-galego/` — experimentos e projetos específicos.
+Tipos e variáveis, estruturas condicionais e de repetição, funções, operações matemáticas, manipulação de texto e arquivos, datas, validação de dados, requisições HTTP e comunicação assíncrona.
 
-A estrutura pode mudar conforme novos estudos e projetos forem incorporados.
+## Executar
 
-## ▶️ Executando um arquivo
-Com Python 3:
+É necessário Python 3. Execute um arquivo individual a partir da raiz:
 
-    python arquivo.py
+```bash
+python caminho/do/arquivo.py
+```
 
-Ou, dependendo do sistema:
+No Linux/macOS, pode ser necessário usar `python3`. Alguns exemplos dependem de serviços externos ou bibliotecas adicionais; confira os imports e as instruções do diretório antes de executar.
 
-    python3 arquivo.py
+## Observações
 
-Projetos que possuam dependências próprias devem ser executados seguindo os arquivos de configuração presentes no respectivo diretório.
-
-## 🚧 Status
-**Em desenvolvimento contínuo.**
-
-Este repositório funciona como um registro da minha evolução em Python. Alguns arquivos são exercícios pequenos e outros exploram aplicações mais completas.
+Este é um repositório de aprendizagem, não um pacote Python único. Os scripts são independentes e podem exigir entradas, arquivos auxiliares ou serviços específicos.
