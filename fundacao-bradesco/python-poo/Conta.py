@@ -26,4 +26,4 @@ class Conta:
         self.saldo+=valor
     
     def extrato(self):
-        print("Cliente:",self._titular,"Saldo Atual:",self._saldo)
+        print("Cliente:",self.titular,"Saldo Atual:",self.saldo)
