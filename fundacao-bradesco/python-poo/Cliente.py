@@ -1,5 +1,13 @@
 class Cliente:
-    def __init__(self, n, fone):
+    def __init__(self, nome, telefone):
 
-        self._nome = n
-        self._telefone = fone
+        self._nome = nome
+        self._telefone = telefone
+
+        #metodo Get
+        def get_nome(self):
+            return self._nome
+
+        #metodo Set
+        def set_nome(self, nome):
+            self._nome = nome
