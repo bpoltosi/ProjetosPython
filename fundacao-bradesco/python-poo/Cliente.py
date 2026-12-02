@@ -4,6 +4,7 @@ class Cliente:
         self._nome = nome
         self._telefone = telefone
 
+    # Getter e setter do nome
     @property
     def nome(self):
         return self._nome
@@ -12,6 +13,7 @@ class Cliente:
     def nome(self, nome):
         self._nome = nome
 
+    # Getter e setter do telefone
     @property
     def telefone(self):
         return self._telefone
